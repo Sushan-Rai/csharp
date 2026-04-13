@@ -1,0 +1,15 @@
+E:\presidio-self-learning\Csharp\task-7\bin\Debug\net10.0\task-7.exe
+E:\presidio-self-learning\Csharp\task-7\bin\Debug\net10.0\task-7.deps.json
+E:\presidio-self-learning\Csharp\task-7\bin\Debug\net10.0\task-7.runtimeconfig.json
+E:\presidio-self-learning\Csharp\task-7\bin\Debug\net10.0\task-7.dll
+E:\presidio-self-learning\Csharp\task-7\bin\Debug\net10.0\task-7.pdb
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\task-7.GeneratedMSBuildEditorConfig.editorconfig
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\task-7.AssemblyInfoInputs.cache
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\task-7.AssemblyInfo.cs
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\task-7.csproj.CoreCompileInputs.cache
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\task-7.sourcelink.json
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\task-7.dll
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\refint\task-7.dll
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\task-7.pdb
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\task-7.genruntimeconfig.cache
+E:\presidio-self-learning\Csharp\task-7\obj\Debug\net10.0\ref\task-7.dll
